@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Light mode — warm off-white base with vibrant violet/fuchsia primary */
+    --background: 270 20% 98%;
+    --foreground: 260 20% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 260 20% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 260 20% 10%;
+
+    /* Vibrant violet — trending "Digital Lavender" + electric purple */
+    --primary: 271 81% 56%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Soft blush secondary */
+    --secondary: 310 30% 94%;
+    --secondary-foreground: 271 50% 25%;
+
+    /* Muted warm lilac */
+    --muted: 270 20% 95%;
+    --muted-foreground: 260 15% 50%;
+
+    /* Fuchsia accent — "Viva Magenta" meets electric pink */
+    --accent: 322 85% 60%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 270 20% 88%;
+    --input: 270 20% 91%;
+    --ring: 271 81% 56%;
+
+    /* Charts — vibrant trend palette */
+    --chart-1: 271 81% 56%;
+    --chart-2: 322 85% 60%;
+    --chart-3: 190 80% 50%;
+    --chart-4: 43 96% 58%;
+    --chart-5: 160 70% 45%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 270 20% 97%;
+    --sidebar-foreground: 260 20% 20%;
+    --sidebar-primary: 271 81% 56%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 310 30% 92%;
+    --sidebar-accent-foreground: 271 50% 25%;
+    --sidebar-border: 270 20% 88%;
+    --sidebar-ring: 271 81% 56%;
+  }
+
+  .dark {
+    /* Dark mode — deep space purple with neon accents */
+    --background: 256 28% 9%;
+    --foreground: 270 20% 95%;
+
+    --card: 256 25% 12%;
+    --card-foreground: 270 20% 95%;
+
+    --popover: 256 25% 11%;
+    --popover-foreground: 270 20% 95%;
+
+    /* Electric violet/indigo primary in dark */
+    --primary: 271 91% 68%;
+    --primary-foreground: 256 28% 9%;
+
+    /* Deep purple secondary */
+    --secondary: 256 20% 18%;
+    --secondary-foreground: 270 20% 90%;
+
+    /* Dark muted */
+    --muted: 256 20% 16%;
+    --muted-foreground: 270 15% 58%;
+
+    /* Hot fuchsia accent */
+    --accent: 322 90% 65%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 256 20% 20%;
+    --input: 256 20% 18%;
+    --ring: 271 91% 68%;
+
+    /* Charts */
+    --chart-1: 271 91% 68%;
+    --chart-2: 322 90% 65%;
+    --chart-3: 190 85% 55%;
+    --chart-4: 43 96% 62%;
+    --chart-5: 160 75% 50%;
+
+    --sidebar-background: 256 28% 8%;
+    --sidebar-foreground: 270 20% 90%;
+    --sidebar-primary: 271 91% 68%;
+    --sidebar-primary-foreground: 256 28% 9%;
+    --sidebar-accent: 256 20% 16%;
+    --sidebar-accent-foreground: 270 20% 90%;
+    --sidebar-border: 256 20% 18%;
+    --sidebar-ring: 271 91% 68%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+  }
+}
